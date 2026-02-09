@@ -46,7 +46,7 @@ def main():
     subprocess.run(['npm', 'install'], cwd=f'{ROOT_DIR}/as', stdout=subprocess.DEVNULL, check=True)
     subprocess.run(['npm', 'run', 'asbuild'], cwd=f'{ROOT_DIR}/as', stdout=subprocess.DEVNULL, check=True)
     subprocess.run(
-        ['cmake', '-B', 'build', '-DENABLE_DEMO=1', '-DVB_ENABLE_DEV_FEATURE=0'],
+        ['cmake', '-B', 'build', '-DCMAKE_BUILD_TYPE=Release', '-DENABLE_DEMO=1', '-DVB_ENABLE_DEV_FEATURE=0'],
         cwd=f'{ROOT_DIR}/wasm-compiler',
         stdout=subprocess.DEVNULL,
         check=True
