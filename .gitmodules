@@ -1,0 +1,3 @@
+[submodule "wasm-compiler"]
+	path = wasm-compiler
+	url = https://github.com/wasm-ecosystem/wasm-compiler.git

@@ -1,0 +1,11 @@
+{
+  "name": "memorybench-assemblyscript",
+  "version": "1.0.0",
+  "description": "AssemblyScript Hello World for memory benchmark",
+  "scripts": {
+    "asbuild": "asc assembly/index.ts --use abort= --target release --outFile build/release.wasm"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.27.0"
+  }
+}
